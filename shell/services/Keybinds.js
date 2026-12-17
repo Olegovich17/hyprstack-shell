@@ -54,7 +54,7 @@ function fromHyprland(values, catalog = [], apps = []) {
         if (appIndex !== undefined)
             value.appIndex = appIndex;
     }
-    var order = ["Shell","Applications","Windows","Workspaces","Capture","Clipboard","Media","Session","Custom"];
+    var order = ["Shell","Applications","Windows","Workspaces","Capture","Clipboard","Media","Wallpaper","Session","Custom"];
     return Array.from(groups.values()).sort((a,b) => {
         var ai = order.indexOf(a.category), bi = order.indexOf(b.category);
         return (ai < 0 ? order.length : ai) - (bi < 0 ? order.length : bi)
