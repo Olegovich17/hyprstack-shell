@@ -6707,3 +6707,164 @@ msgstr ""
 msgctxt "display orientation"
 msgid "Portrait (270°)"
 msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "PPPoE connection"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "DNS"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Profile"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Profile name"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "A name for this connection, e.g. Home PPPoE"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Profile name is required"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Parent interface"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Wired interface connected to the modem"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Select an interface"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Username"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Username is required"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Leave empty to keep the saved password"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Service name (optional)"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Usually left empty"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Dial whenever the wired interface is available"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Reconnect on connection loss"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Redial when the session drops unexpectedly"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Attempts"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Retries before giving up"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Enter a value between 1 and 10"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Interval (s)"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Seconds between retries"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Enter a value between 5 and 300"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Could not save the PPPoE connection"
+msgstr ""
+
+#: modules/nexus/common/EthernetSection.qml
+msgid "Add PPPoE connection"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Connecting"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Connected"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Connection failed"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Disconnecting"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Disconnection failed"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Connection lost"
+msgstr ""
+
+#: services/Nmcli.qml
+msgid "Error code: %1"
+msgstr ""
+
+#: services/Nmcli.qml
+msgctxt "network error code and message"
+msgid "Error %1: %2"
+msgstr ""
+
+#: modules/nexus/pages/services/NotificationsPage.qml
+msgid "Wired connection progress"
+msgstr ""
+
+#: modules/nexus/pages/services/NotificationsPage.qml
+msgid "Wired connection changes"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "MTU (optional)"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Maximum packet size; leave empty for automatic (1500)"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Enter a value between 128 and 1500"
+msgstr ""
+
+#: modules/nexus/common/EthernetSection.qml
+msgid "MTU"
+msgstr ""
+
+#: modules/nexus/pages/network/PppoeDetailPage.qml
+msgid "Account"
+msgstr ""
