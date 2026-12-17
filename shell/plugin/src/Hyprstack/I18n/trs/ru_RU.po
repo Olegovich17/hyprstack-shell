@@ -1281,6 +1281,14 @@ msgstr "Язык интерфейса, город для погоды и еди�
 msgid "Keyboard shortcuts"
 msgstr "Сочетания клавиш"
 
+#: modules/nexus/pages/KeybindsPage.qml
+msgid "Wallpaper"
+msgstr "Обои"
+
+#: modules/nexus/pages/KeybindsPage.qml
+msgid "Next wallpaper"
+msgstr "Следующие обои"
+
 #: modules/nexus/PageRegistry.qml
 msgid "Current key bindings and mouse gestures"
 msgstr "Текущие сочетания клавиш и жесты мыши"
@@ -3270,6 +3278,54 @@ msgstr "Локальные обои не найдены"
 #: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
 msgid "Select a folder with wallpapers"
 msgstr "Выберите папку с обоями"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Current wallpaper"
+msgstr "Текущие обои"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "No wallpaper selected"
+msgstr "Обои не выбраны"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Automatic change"
+msgstr "Автоматическая смена"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Change wallpaper automatically"
+msgstr "Менять обои автоматически"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "From the folder above"
+msgstr "Из папки выше"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Paused in game mode"
+msgstr "Приостановлено в игровом режиме"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Random order"
+msgstr "Случайный порядок"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "In order"
+msgstr "По порядку"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Order"
+msgstr "Порядок"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "After the last wallpaper the list starts over"
+msgstr "После последних обоев список начинается сначала"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Interval"
+msgstr "Интервал"
+
+#: modules/nexus/pages/wallandstyle/WallpaperSelect.qml
+msgid "Minutes between changes"
+msgstr "Минут между сменами"
 
 #: modules/nexus/pages/WallpaperAndStyle.qml
 msgid "Wallpaper disabled"
@@ -7419,6 +7475,14 @@ msgstr "Отключить дрожание окон при перетаскив
 #: modules/nexus/pages/GameModePage.qml
 msgid "Disable motion blur"
 msgstr "Отключить размытие движения"
+
+#: modules/nexus/pages/GameModePage.qml
+msgid "Wallpaper change"
+msgstr "Смена обоев"
+
+#: modules/nexus/pages/GameModePage.qml
+msgid "Pause automatic wallpaper changes and the next action"
+msgstr "Приостанавливать автоматическую смену обоев и действие «Далее»"
 
 #: modules/nexus/pages/GameModePage.qml
 msgid "Tearing"
