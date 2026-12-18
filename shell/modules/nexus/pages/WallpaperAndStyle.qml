@@ -253,6 +253,26 @@ PageBase {
 
         ToggleRow {
             Layout.topMargin: Tokens.spacing.extraSmall / 2 - parent.spacing
+            objectName: "appearanceDesktopIcons"
+            text: Tr.tr("Desktop icons")
+            subtext: Tr.tr("Files and folders on the desktop, in floating window mode")
+            checked: DesktopIcons.enabled
+            onToggled: DesktopIcons.setEnabled(checked)
+        }
+
+        SliderRow {
+            Layout.topMargin: Tokens.spacing.extraSmall / 2 - parent.spacing
+            objectName: "appearanceDesktopIconSize"
+            visible: DesktopIcons.enabled
+            icon: "photo_size_select_large"
+            label: Tr.tr("Desktop icon size")
+            valueLabel: `${DesktopIcons.iconSize} px`
+            value: (DesktopIcons.iconSize - 24) / 104
+            onMoved: value => DesktopIcons.setSize(24 + value * 104)
+        }
+
+        ToggleRow {
+            Layout.topMargin: Tokens.spacing.extraSmall / 2 - parent.spacing
             objectName: "appearanceTilingGaps"
             text: Tr.tr("Gaps in tiling mode")
             subtext: Tr.tr("Toggle with Win+G")

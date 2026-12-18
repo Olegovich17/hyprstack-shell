@@ -61,6 +61,8 @@ MouseArea {
     Elevation {
         id: menu
 
+        objectName: "menuPanel"
+
         x: {
             watcher.transform; // mapToItem is not reactive so this forces updates
             const item = root.attachTo;
@@ -127,7 +129,7 @@ MouseArea {
 
                         Layout.fillWidth: true
                         implicitWidth: menuOptionRow.implicitWidth + Tokens.padding.medium * 2
-                        implicitHeight: menuOptionRow.implicitHeight + Tokens.padding.medium * 2
+                        implicitHeight: Math.max(menuOptionRow.implicitHeight, custom.implicitHeight) + Tokens.padding.medium * 2
 
                         radius: active ? Tokens.rounding.medium : Tokens.rounding.extraSmall
                         topLeftRadius: index === 0 ? Tokens.rounding.medium : radius
@@ -148,7 +150,7 @@ MouseArea {
                             bottomRightRadius: parent.bottomRightRadius
 
                             color: item.active ? Colours.palette.m3onTertiaryContainer : Colours.palette.m3onSurface
-                            disabled: !root.expanded
+                            disabled: !root.expanded || !!item.modelData?.content
                             onClicked: {
                                 root.itemSelected(item.modelData);
                                 if (root.updateActiveOnSelection)
@@ -160,6 +162,8 @@ MouseArea {
 
                         RowLayout {
                             id: menuOptionRow
+
+                            visible: !item.modelData?.content
 
                             anchors.fill: parent
                             anchors.margins: Tokens.padding.medium
@@ -191,6 +195,16 @@ MouseArea {
                                     color: item.active ? Colours.palette.m3onTertiaryContainer : Colours.palette.m3onSurfaceVariant
                                 }
                             }
+                        }
+
+                        // A row may bring its own control, such as a slider.
+                        Loader {
+                            id: custom
+
+                            anchors.fill: parent
+                            anchors.margins: Tokens.padding.medium
+                            active: !!item.modelData?.content
+                            sourceComponent: item.modelData?.content ?? null
                         }
                     }
                 }

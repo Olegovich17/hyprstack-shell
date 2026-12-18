@@ -8128,3 +8128,111 @@ msgstr "MTU"
 #: modules/nexus/pages/network/PppoeDetailPage.qml
 msgid "Account"
 msgstr "Учётная запись"
+#: modules/background/DesktopIconsView.qml
+msgid "Open in file manager"
+msgstr "Открыть в файловом менеджере"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Rename"
+msgstr "Переименовать"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Move to Trash"
+msgstr "Удалить в корзину"
+
+#: modules/background/DesktopIconsView.qml
+msgid "New name"
+msgstr "Новое имя"
+
+#: modules/background/DesktopIconsView.qml
+msgid "A name cannot contain /"
+msgstr "Имя не может содержать /"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Rename failed"
+msgstr "Не удалось переименовать"
+
+#: modules/background/DesktopIconsView.qml
+#, qt-format
+msgid "Unable to rename %1"
+msgstr "Не удалось переименовать %1"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Delete failed"
+msgstr "Не удалось удалить"
+
+#: modules/background/DesktopIconsView.qml
+#, qt-format
+msgid "Unable to move %1 to Trash"
+msgstr "Не удалось переместить %1 в корзину"
+
+#: modules/nexus/pages/WallpaperAndStyle.qml
+msgid "Desktop icons"
+msgstr "Значки рабочего стола"
+
+#: modules/nexus/pages/WallpaperAndStyle.qml
+msgid "Files and folders on the desktop, in floating window mode"
+msgstr "Файлы и папки на рабочем столе, в режиме плавающих окон"
+
+#: modules/background/DesktopIconsView.qml
+msgid "New folder"
+msgstr "Новая папка"
+
+#: modules/background/DesktopIconsView.qml
+msgid "New file"
+msgstr "Новый файл"
+
+#: modules/background/DesktopIconsView.qml
+msgid "An item with this name already exists"
+msgstr "Элемент с таким именем уже существует"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Create failed"
+msgstr "Не удалось создать"
+
+#: modules/background/DesktopIconsView.qml
+#, qt-format
+msgid "Unable to create %1"
+msgstr "Не удалось создать %1"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Cut"
+msgstr "Вырезать"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Paste into folder"
+msgstr "Вставить в папку"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Paste failed"
+msgstr "Не удалось вставить"
+
+#: modules/background/DesktopIconsView.qml
+msgid "The clipboard has no files"
+msgstr "В буфере обмена нет файлов"
+
+#: modules/background/DesktopIconsView.qml
+#, qt-format
+msgid "Unable to paste %1"
+msgstr "Не удалось вставить %1"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Move failed"
+msgstr "Не удалось переместить"
+
+#: modules/background/DesktopIconsView.qml
+#, qt-format
+msgid "Unable to move %1"
+msgstr "Не удалось переместить %1"
+
+#: modules/background/AppPicker.qml
+msgid "Search applications"
+msgstr "Поиск приложений"
+
+#: modules/background/DesktopIconsView.qml
+msgid "Icon size"
+msgstr "Размер значков"
+
+#: modules/nexus/pages/WallpaperAndStyle.qml
+msgid "Desktop icon size"
+msgstr "Размер значков на рабочем столе"

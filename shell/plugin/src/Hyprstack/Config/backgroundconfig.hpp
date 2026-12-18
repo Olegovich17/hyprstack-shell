@@ -57,6 +57,13 @@ class WallpaperAutoChange : public settings::ObjectNode {
     // Milliseconds between changes, shared by both orders.
     CONFIG_GLOBAL_PROPERTY(int, interval, 900000)
 };
+class DesktopIcons : public settings::ObjectNode {
+    CONFIG_NODE(DesktopIcons, settings::ObjectNode)
+
+    CONFIG_PROPERTY(bool, enabled, false)
+    // Edge of the icon image in logical pixels.
+    CONFIG_PROPERTY(int, iconSize, 52)
+};
 
 class BackgroundConfig : public settings::ObjectNode {
     CONFIG_NODE(BackgroundConfig, settings::ObjectNode)
@@ -66,6 +73,7 @@ class BackgroundConfig : public settings::ObjectNode {
     CONFIG_SUBOBJECT(DesktopClock, desktopClock)
     CONFIG_SUBOBJECT(BackgroundVisualiser, visualiser)
     CONFIG_SUBOBJECT(WallpaperAutoChange, autoChange)
+    CONFIG_SUBOBJECT(DesktopIcons, desktopIcons)
 };
 
 } // namespace hyprstack::config
